@@ -22,4 +22,5 @@ Player theDude;
 LUA::LuaTalker::addReferenceToLua("myMan",theDude);
 ```
 The ```sol:no_constructor``` option tells Sol to not create a ```.new()```, the function name ("new") can be anything but will result in an error if called.  
+
 ```addReferenceToLua()``` adds a reference to the object so it can be accessed from lua. If it is not a primitive data type, then it needs to be defined with a usertype
