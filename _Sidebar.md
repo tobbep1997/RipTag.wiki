@@ -1,0 +1,6 @@
+* [Home](https://github.com/tobbep1997/RipTag/wiki)
+* [Lua Talker](https://github.com/tobbep1997/RipTag/wiki/Lua-Talker#lua-talker)
+    * [Lua Functions](https://github.com/tobbep1997/RipTag/wiki/Lua-Talker#lua-functions)
+    * [Code Samples](https://github.com/tobbep1997/RipTag/wiki/Lua-Talker#code-samples)
+    * [Lua Table References](https://github.com/tobbep1997/RipTag/wiki/Lua-Talker#lua-table-references)
+        * [Input](https://github.com/tobbep1997/RipTag/wiki/Lua-Talker#input-1)
