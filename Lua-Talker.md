@@ -1,5 +1,5 @@
 # Lua Talker
-To get the global Lua Talker instance you fetch it with ```LuaTalker::GetInstance()```
+To get the global Lua Talker instance, fetch it with ```LuaTalker::GetInstance()```
 ## Concept Descriptions (better name plox)
 ### Usertype
 a Usertype is a method to expose functions to lua and how functions are interpreted by the Lua environment
