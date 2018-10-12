@@ -1,8 +1,19 @@
 # Lua Talker
 To get the global Lua Talker instance you fetch it with ```LuaTalker::GetInstance()```
-## Concept Descriptions
+## Concept Descriptions (better name plox)
 ### Usertype
 a Usertype is a method to expose functions to lua and how functions are interpreted by the Lua environment
+
+## Lua Functions
+### Input
+If you want to use input such as key press in Lua use the ```Input.*``` table  
+For specific keys, use the ```Keys.*``` enumerator  
+Example:
+```
+if(Input.IsKeyPressed(Keys.W)) then
+   print("moving forwards!")
+end  
+``` 
 ## Code Samples
 ### Run Lua Script
 ```
@@ -52,5 +63,18 @@ solState->new_enum("My Babies",
                        "Daisy", 0,
                        "Milo", 1,
                        "Alex", 2);
+```
 
-
+## Lua Table References
+### Input:
+```
+IsKeyPressed(Keys key)
+IsLeftMousePressed()
+IsMiddleMousePressed()
+IsRightMousePressed()
+GetLastPressed()
+GetMouseDelta()
+GetMousePos()
+GetMousePosLH()
+GetWindowSize()
+```
