@@ -68,13 +68,21 @@ solState->new_enum("My Babies",
 ## Lua Table References
 ### Input:
 ```
-IsKeyPressed(Keys key)
-IsLeftMousePressed()
-IsMiddleMousePressed()
-IsRightMousePressed()
-GetLastPressed()
-GetMouseDelta()
-GetMousePos()
-GetMousePosLH()
-GetWindowSize()
+IsKeyPressed(Keys key) -- Check if specified key is pressed
+
+IsLeftMousePressed()   -- Check if Left Mouse Button is pressed 
+
+IsMiddleMousePressed() -- Check if Middle Mouse Button is pressed
+
+IsRightMousePressed()  -- Check if Right Mouse Button is pressed
+
+GetLastPressed()       -- Get the last button that was pressed
+
+GetMouseDelta()        -- Get the distance the mouse has moved since last frame
+
+GetMousePos()          -- Get current mouse position
+
+GetMousePosLH()        -- Get current mouse position in left-handed coordinates
+
+GetWindowSize()        -- Get the window size for the application
 ```
