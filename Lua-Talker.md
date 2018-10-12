@@ -30,8 +30,8 @@ The ```sol:no_constructor``` option tells Sol to not create a ```.new()```, the 
 If you need to add a function based on input types you have to use ```sol::resolve<T>``` to specify which function to use:  
 
 ```
-sol::usertype<Player> playerType("new" , sol:no_constructor, 
-                                 "setPosition", sol::resolve<void(float, float, float ,float)>&Player::setPosition);
+sol::usertype<Player> playerType(
+"new" , sol:no_constructor, "setPosition", sol::resolve<void(float, float, float ,float)>&Player::setPosition);
 ```
 
 if you want to define an object to Lua directly you can access the ```sol::state_view``` and set a usertype
