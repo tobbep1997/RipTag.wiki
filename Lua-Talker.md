@@ -29,7 +29,7 @@ Default search folder is currently ```$(SolutionDir)Riptag```
 sol::usertype<Player> playerType("new" , sol:no_constructor, 
                                  "setPosition", &Player::setPosition);
 
-LUA::LuaTalker::defineObjectToLua(playerType);
+LUA::LuaTalker::defineObjectToLua("Player", playerType);
 
 Player theDude;
 LUA::LuaTalker::addReferenceToLua("myMan",theDude);
