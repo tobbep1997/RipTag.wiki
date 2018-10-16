@@ -19,7 +19,7 @@ end
 ```
 LUA::LuaTalker::RunScript("print('this text will now be printed in the console')");
 
-LUA::LuaTalker::LoadFile("File_Destination");
+LUA::LuaTalker::LoadFile(File_Destination);
 ```
 ```LoadFile``` will run the specified script.   
   
