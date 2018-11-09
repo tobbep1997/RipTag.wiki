@@ -12,7 +12,9 @@ texture :	name of texture to be used
 p,u,h	:	indicates start of pressed, unpressed and hover texture names
 
 
-Nedan kommer en förklaring på allt som händer i filen. Observera att i den riktiga filen ska det inte vara några radavstånd. För att förminska förvirring finns det en “RawFile” del längst ner i dokumentet som visar exakt hur filen ska se ut. 
+Nedan kommer en förklaring på allt som händer i filen. Observera att i den riktiga filen ska det inte vara några radavstånd. För att förminska förvirring finns det en färdig fil som visar exakt hur det ska se ut här: 
+
+https://pastebin.com/j76NTgA7 
 
 --------------------------------------------------------------------------------------------------------------------------
 
@@ -51,44 +53,8 @@ texture			:	nästa rad innehåller texture data
 pPIRASRUM,uDAB,hPIRASRUM	:	Namn på pressed, unpressed och hover textures
 
 0			:	nytt element med typen 0 (Quad)
-i
+i                       :
 0.5,0.5;2.0,2.0		:	OBSERVERA: Ingen radie här då det är en quad
 Osv . . .
 
-
-
---------------------------------------------------------------------------------------------------------------------------
-
-RawFile
-3
-1
-i
-0.2,0.5;2.0,2.0;0.5
-pp
-0
-b
-1
-text
-One
-f
-consolas16
-c
-r000.0g00.00b255.0a0.500
-texture
-pPIRASRUM,uDAB,hPIRASRUM
-0
-i
-0.5,0.5;2.0,2.0
-pp
-0
-b
-1
-text
-Two
-f
-consolas16
-c
-r255.0g0.000b0.000a1.000
-texture
-pSPHERE,uSPHERE,hPIRASRUM
 --------------------------------------------------------------------------------------------------------------------------
