@@ -53,8 +53,11 @@ texture			:	nästa rad innehåller texture data
 pPIRASRUM,uDAB,hPIRASRUM	:	Namn på pressed, unpressed och hover textures
 
 0			:	nytt element med typen 0 (Quad)
+
 i                       :
+
 0.5,0.5;2.0,2.0		:	OBSERVERA: Ingen radie här då det är en quad
+
 Osv . . .
 
 --------------------------------------------------------------------------------------------------------------------------
